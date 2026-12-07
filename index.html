@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1d1c">
+  <title>روز دانشجو | انجمن علمی آینده</title>
+  <meta name="description" content="یک تجربه‌ی کوتاه و نوستالژیک برای روز دانشجو؛ کامپیوتر قدیمی خطا می‌دهد، بازیابی می‌کند و در آخر جشن می‌گیرد. انجمن علمی آینده، دانشگاه علوم پزشکی شیراز.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+  <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/VT323-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-scene="boot">
+
+  <div class="desktop" aria-hidden="true">
+    <div class="desktop__grid"></div>
+    <div class="desktop__glow"></div>
+  </div>
+
+  <main id="experience">
+
+    <!-- ============ SCENE 1 · BOOT ============ -->
+    <section class="scene scene--boot" id="scene-boot" aria-labelledby="boot-heading">
+      <div class="boot">
+        <div class="boot__head">
+          <span class="pc" aria-hidden="true"></span>
+          <p class="boot__brand" dir="ltr">AYANDEH&nbsp;BIOS <span>v2.16</span></p>
+          <p class="boot__date" dir="ltr">16 AZAR</p>
+        </div>
+
+        <h1 class="sr-only" id="boot-heading">راه‌اندازی سیستم</h1>
+
+        <ul class="boot__lines" dir="ltr" aria-hidden="true">
+          <li style="--d:.15s"><span>INITIALIZING SYSTEM</span><b class="ok">[ OK ]</b></li>
+          <li style="--d:.65s"><span>CHECKING STUDENT STATUS</span><b class="bad">[ !! ]</b></li>
+          <li style="--d:1.15s"><span>LOADING UNIVERSITY LIFE</span><b class="warn">47%</b></li>
+          <li style="--d:1.6s"><span>ERROR: TOO MANY OPEN TASKS</span><b class="bad">[ ! ]</b></li>
+        </ul>
+
+        <div class="boot__load" dir="ltr" aria-hidden="true">
+          <span>MEMORY CHECK</span>
+          <span>640K OK</span>
+        </div>
+        <div class="boot__bar" dir="ltr" aria-hidden="true"><span></span></div>
+
+        <p class="boot__hint" dir="ltr" aria-hidden="true">&gt; BOOTING DESKTOP<span class="cursor" aria-hidden="true"></span></p>
+        <p class="sr-only">در حال راه‌اندازی سیستم. بررسی وضعیت دانشجو. بارگذاری زندگی دانشگاهی.</p>
+      </div>
+    </section>
+
+    <!-- ============ SCENE 2 · ERROR DESKTOP ============ -->
+    <section class="scene scene--errors" id="scene-errors" aria-labelledby="errors-heading" hidden>
+      <h2 class="sr-only" id="errors-heading">خطاهای سیستم</h2>
+      <p class="sr-only">
+        سیستم هشت خطا پیدا کرده است: خواب کافی پیدا نشد؛ وقت آزاد پیدا نشد؛
+        انگیزه برای شروع تکالیف پیدا نشد؛ برنامه‌ریزی ده‌ساله از دسترس خارج شد؛
+        حافظه کافی برای امتحانات موجود نیست؛ زندگی اجتماعی پاسخ نمی‌دهد؛
+        آخر هفته یافت نشد؛ تعداد پروژه‌های در حال اجرا بیش از حد مجاز است.
+      </p>
+
+      <div class="desk-icons" aria-hidden="true">
+        <div class="dicon dicon--folder">
+          <i class="dicon__art"></i>
+          <span>پروژه‌ها</span>
+          <b>99+</b>
+        </div>
+        <div class="dicon dicon--bin">
+          <i class="dicon__art"></i>
+          <span>سبد بازیافت</span>
+          <b>8</b>
+        </div>
+      </div>
+
+      <div class="windows" id="windows" aria-hidden="true">
+
+        <article class="win win--1" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#01</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>خواب کافی پیدا نشد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\STUDENT\SLEEP.DLL</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--2" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#02</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>وقت آزاد پیدا نشد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\STUDENT\FREE_TIME.SYS</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--3" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#03</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>انگیزه برای شروع تکالیف پیدا نشد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\STUDENT\MOTIVATION.EXE</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--4" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#04</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>برنامه‌ریزی ده‌ساله از دسترس خارج شد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\PLANS\10_YEAR_PLAN.DAT</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--5" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#05</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>حافظه کافی برای امتحانات موجود نیست!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\EXAMS\MEMORY.RAM</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--6" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#06</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>زندگی اجتماعی پاسخ نمی‌دهد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\SOCIAL\LIFE.NET</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--7" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#07</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>آخر هفته یافت نشد!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\WEEKEND\SATURDAY.DLL</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="win win--8" data-win>
+          <div class="win__bar">
+            <span class="win__title"><i class="win__ico win__ico--red"></i>SYSTEM ERROR <span class="win__code">#08</span></span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body">
+            <div class="win__msg">
+              <span class="ico ico--error" aria-hidden="true">×</span>
+              <p>تعداد پروژه‌های در حال اجرا بیش از حد مجاز است!</p>
+            </div>
+            <div class="win__foot">
+              <span class="win__path" dir="ltr">C:\PROJECTS\RUNNING_TASKS.LOG</span>
+              <span class="win__ok">OK</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="warning-layer" id="warning-layer" hidden>
+        <div class="warning-layer__dim" aria-hidden="true"></div>
+        <article class="win win--warning" role="dialog" aria-modal="true" aria-labelledby="warn-title" aria-describedby="warn-desc">
+          <div class="win__bar win__bar--alert">
+            <span class="win__title"><i class="win__ico win__ico--amber"></i>SYSTEM WARNING</span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+          <div class="win__body warn">
+            <span class="warn__icon" aria-hidden="true">!</span>
+            <h2 class="warn__title" id="warn-title">هشدار سیستم</h2>
+            <p class="warn__msg" id="warn-desc">با وجود تمام خطاهای شناسایی‌شده، سیستم همچنان فعال است!</p>
+            <p class="warn__meta" dir="ltr" aria-hidden="true">8 ERRORS · 0 FIXED · STILL RUNNING</p>
+            <button class="btn btn--retry" type="button" id="retry" aria-describedby="warn-desc">
+              <span class="btn__retry" aria-hidden="true">↻</span>
+              <span>تلاش مجدد</span>
+            </button>
+            <p class="warn__hint" dir="ltr" aria-hidden="true">CLICK RETRY TO RECOVER</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SCENE 4 · RECOVERY ============ -->
+    <section class="scene scene--recovery" id="scene-recovery" aria-labelledby="rec-title" hidden>
+      <article class="win win--recovery">
+        <div class="win__bar win__bar--recovery">
+          <span class="win__title"><i class="win__ico win__ico--green"></i>SYSTEM RECOVERY</span>
+          <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+        </div>
+        <div class="win__body rec">
+          <p class="rec__eyebrow" dir="ltr" aria-hidden="true">&gt; SAFE MODE · RECOVERING STUDENT DATA</p>
+          <h2 class="rec__title" id="rec-title" tabindex="-1">بازیابی سیستم</h2>
+
+          <div class="progress" id="progress" role="progressbar" aria-labelledby="rec-title" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div class="progress__track">
+              <div class="progress__fill" id="progress-fill"></div>
+            </div>
+            <div class="progress__meta">
+              <span class="progress__pct" id="progress-pct" dir="ltr">0%</span>
+              <span class="progress__label" dir="ltr">RECOVERING</span>
+            </div>
+          </div>
+
+          <ul class="rec__log" id="recovery-log">
+            <li>خاطرات: بازیابی شد.</li>
+            <li>تجربه‌ها: ذخیره شد.</li>
+            <li>اشتباهات: به تجربه تبدیل شد.</li>
+            <li>مهارت‌ها: ارتقا پیدا کرد.</li>
+            <li>رویاها: همچنان در حال اجرا.</li>
+            <li>آینده: در دست توسعه...</li>
+          </ul>
+
+          <p class="rec__term" dir="ltr" aria-hidden="true">&gt; CHECKING MEMORY... OK <span class="cursor"></span></p>
+          <p class="sr-only" id="recovery-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ SCENE 5 · GREETING + MESSAGE ============ -->
+    <section class="scene scene--final" id="scene-final" aria-labelledby="greet-title" hidden>
+      <div class="final">
+
+        <article class="win win--greeting">
+          <div class="win__bar win__bar--final">
+            <span class="win__title"><i class="win__ico win__ico--green"></i>AYANDEH · STUDENT DAY</span>
+            <span class="win__badge" dir="ltr">RECOVERY 100%</span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+
+          <div class="win__body greet">
+            <div class="greet__head">
+              <picture>
+                <source srcset="assets/ayandeh-logo.webp" type="image/webp">
+                <img class="greet__logo" src="assets/ayandeh-logo.png" alt="نشان انجمن علمی آینده" width="560" height="543" loading="lazy" decoding="async">
+              </picture>
+              <div class="greet__org">
+                <strong>انجمن علمی آینده</strong>
+                <span>دانشگاه علوم پزشکی شیراز</span>
+              </div>
+              <span class="greet__stamp" dir="ltr">16 AZAR</span>
+            </div>
+
+            <p class="greet__eyebrow" dir="ltr" aria-hidden="true">&gt; ALL ERRORS KEPT. SYSTEM STILL RUNNING.</p>
+
+            <h2 class="greet__title" id="greet-title" tabindex="-1">
+              با تمام خطاها، آپدیت‌ها و اتفاق‌های پیش‌بینی‌نشده،
+              <span>هنوز داریم ادامه می‌دیم.</span>
+            </h2>
+
+            <p class="greet__body">
+              به افتخار تمام مسیرهایی که طی کردیم، تجربه‌هایی که به دست آوردیم
+              و رویاهایی که هنوز در حال توسعه‌ان...
+            </p>
+
+            <p class="greet__happy">روز دانشجو مبارک! <span aria-hidden="true">❤️</span></p>
+
+            <a class="greet__jump" href="#message-window">
+              <span class="greet__jump-arrow" aria-hidden="true">↓</span>
+              یه پیام هم برامون بنویس
+            </a>
+          </div>
+        </article>
+
+        <article class="win win--message" id="message-window">
+          <div class="win__bar win__bar--message">
+            <span class="win__title"><i class="win__ico win__ico--green"></i>MESSAGE_TO_AYANDEH.txt</span>
+            <span class="win__ctrls"><i>_</i><i>□</i><i>×</i></span>
+          </div>
+
+          <div class="win__body msg">
+            <p class="msg__eyebrow" dir="ltr" aria-hidden="true">&gt; OPEN FILE · 1 FIELD · OPTIONAL</p>
+            <h2 class="msg__title">یه پیام از تو، برای ما</h2>
+            <p class="msg__desc">
+              از روز اول دانشگاه تا امروز، چه چیزی در تو تغییر کرده؟
+              هر حرف، خاطره یا آرزویی داری برامون بنویس. دوست داریم بخونیمش.&nbsp;❤️
+            </p>
+
+            <form id="message-form" novalidate>
+              <label class="msg__label" for="message">از روز اول دانشگاه تا امروز، چه چیزی در تو تغییر کرده؟</label>
+              <textarea id="message" name="entry.1784753926" rows="4" placeholder="مثلاً از شب‌های بیداری تا صبح‌های امتحان..." required aria-describedby="msg-note"></textarea>
+
+              <div class="msg__actions">
+                <button class="btn btn--send" type="submit" id="send">
+                  <span class="btn__led" aria-hidden="true"></span>
+                  <span id="send-label">ارسال پیام</span>
+                </button>
+                <p class="msg__note" id="msg-note">ارسال از طریق گوگل‌فرم انجام می‌شه.</p>
+              </div>
+
+              <p class="msg__feedback" id="msg-feedback" role="status" hidden></p>
+
+              <p class="msg__external-wrap">
+                <a class="msg__external" href="https://docs.google.com/forms/d/e/1FAIpQLSdSjuiQp6pq9E9hAZxvMmDIJ0kj_GytR0EkqmaWS5AAR69z6A/viewform?embedded=true" target="_blank" rel="noopener noreferrer">
+                  یا فرم را در تب جدید باز کن
+                  <span class="ext-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 12 12" width="11" height="11" focusable="false">
+                      <path d="M3 9 9 3M4 3h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                    </svg>
+                  </span>
+                </a>
+              </p>
+            </form>
+
+            <div class="msg__done" id="msg-done" tabindex="-1" role="status" hidden>
+              <span class="msg__check" aria-hidden="true">✓</span>
+              <h3>پیامت ثبت شد.</h3>
+              <p>ممنون که برامون نوشتی.&nbsp;❤️</p>
+              <p class="msg__done-meta" dir="ltr">MESSAGE RECEIVED · GOOGLE FORMS</p>
+            </div>
+          </div>
+        </article>
+
+        <footer class="final-foot">
+          <span class="final-foot__brand" dir="ltr">AYANDEH</span>
+          <span>انجمن علمی آینده · دانشگاه علوم پزشکی شیراز</span>
+          <span class="final-foot__date" dir="ltr">16 AZAR · STUDENT DAY</span>
+        </footer>
+
+      </div>
+    </section>
+  </main>
+
+  <div class="taskbar" aria-hidden="true">
+    <span class="taskbar__brand" dir="ltr">
+      <img src="assets/ayandeh-logo.webp" alt="" width="560" height="543" loading="lazy" decoding="async">
+      AYANDEH<span>OS</span>
+    </span>
+    <span class="taskbar__tab" dir="ltr">STUDENT_DAY.EXE</span>
+    <span class="taskbar__clock" dir="ltr"><i class="taskbar__led"></i>16 AZAR</span>
+  </div>
+
+  <div class="crt" aria-hidden="true"></div>
+
+  <noscript>
+    <div class="nojs">
+      <div class="win win--nojs">
+        <div class="win__bar">
+          <span class="win__title"><i class="win__ico win__ico--amber"></i>SYSTEM MESSAGE</span>
+        </div>
+        <div class="win__body">
+          <h2>جاوااسکریپت خاموش است</h2>
+          <p>برای دیدن این تجربه، جاوااسکریپت مرورگر را روشن کن. اگر دوست نداری، همین حالا می‌تونی پیامت را از فرم بفرستی.</p>
+          <p class="nojs__wish">روز دانشجو مبارک! ❤️</p>
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdSjuiQp6pq9E9hAZxvMmDIJ0kj_GytR0EkqmaWS5AAR69z6A/viewform?embedded=true" target="_blank" rel="noopener noreferrer">ارسال پیام در گوگل‌فرم</a>
+        </div>
+      </div>
+    </div>
+  </noscript>
+
+  <script src="js/experience.js" defer></script>
+</body>
+</html>
